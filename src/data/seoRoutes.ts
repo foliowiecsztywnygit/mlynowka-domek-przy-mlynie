@@ -15,13 +15,13 @@ export interface RouteSeoMeta {
 export const MLYNOWKA_META: RouteSeoMeta = {
   title: 'Młynówka — Domek przy Młynie | Krościenko nad Dunajcem, Pieniny',
   description:
-    'Całoroczny drewniany domek w stylu alpejskim 70 m² na wyłączność. Ponad 1 ha ogrodu z zabytkową młynówką i bezpośrednim wyjściem na szlak na Trzy Korony. Krościenko nad Dunajcem.',
+    'Całoroczny domek w Krościenku nad Dunajcem z sauną i balią na wyłączność. Górskie widoki, duży ogród z młynówką, ognisko, grill i plac zabaw, a zimą własna górka na sanki. Wyjście na szlak na Trzy Korony i Sokolicę tuż nad domkiem.',
   siteName: 'Młynówka — Domek przy Młynie',
   url: `${SITE_URL}/`,
-  image: `${SITE_URL}/mlynowka/857438807.jpg`,
+  image: `${SITE_URL}/mlynowka/zima-sauna-balia.jpg`,
   imageWidth: '1024',
-  imageHeight: '628',
-  imageAlt: 'Młynówka Domek przy Młynie — całoroczny drewniany domek w Krościenku nad Dunajcem',
+  imageHeight: '768',
+  imageAlt: 'Młynówka Domek przy Młynie zimą — całoroczny domek z sauną i balią w Krościenku nad Dunajcem',
   type: 'website',
 };
 

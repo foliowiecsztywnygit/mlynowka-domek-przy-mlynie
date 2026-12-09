@@ -35,9 +35,9 @@ export const Home: React.FC<HomeProps> = () => {
           <div className="container hero-banner-container">
             <div className="hero-cover-banner">
               <img 
-                src="/mlynowka/tlohero.jpg" 
-                alt="Młynówka Domek przy Młynie — widok na ogród, potok i Pieniny" 
-                className="hero-cover-image" 
+                src="/mlynowka/zima-sauna-balia.jpg" 
+                alt="Młynówka Domek przy Młynie zimą — domek z sauną i balią na tle Pienin" 
+                className="hero-cover-image hero-cover-image--winter" 
               />
               <div className="hero-cover-gradient-overlay" />
             </div>
@@ -54,7 +54,7 @@ export const Home: React.FC<HomeProps> = () => {
           </h1>
 
           <p className="hero-lead">
-            Krościenko nad Dunajcem. Drewniany całoroczny domek w stylu nowoczesnej stodoły — 70 m² prywatnej przestrzeni na wyłączność oraz ponad hektar zielonego ogrodu z własną, szumiącą młynówką.
+            Całoroczny domek w Krościenku nad Dunajcem z sauną i balią na wyłączność. Górskie widoki, duży ogród z młynówką, ognisko, grill i plac zabaw, a zimą własna górka na sanki. Wyjście na szlak na Trzy Korony i Sokolicę tuż nad domkiem.
           </p>
 
           <nav className="hero-pipe-menu" aria-label="Nawigacja sekcji">
